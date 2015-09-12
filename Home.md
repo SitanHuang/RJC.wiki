@@ -4,6 +4,16 @@ $ = global variables
 
 @ = class variables
 
+types:
+
+    int
+    
+    decimal
+    
+    string
+    
+    class
+
 support:
 
     operator overloading
