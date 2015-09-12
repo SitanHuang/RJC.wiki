@@ -10,7 +10,7 @@ support:
 
     static methods
 
-    overriding methods
+    overriding methods **WIP**
 ```
 load 'std/' + "std.j"
 /this is a comment
