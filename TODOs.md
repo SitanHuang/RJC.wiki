@@ -1,6 +1,6 @@
 # TODOs
 
-~~1. modules(global pre-defined classes)~~
+1. ~~modules~~
 
 2. `array$contains`
 
