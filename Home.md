@@ -20,7 +20,7 @@ support:
 
     static methods
 
-    overriding methods **WIP**
+    overriding methods
 
 ```
 load 'std/' + "std.j"
