@@ -38,3 +38,8 @@ puts 'eee'
 end
 p$a
 ```
+output:
+```
+hahaha
+eee
+```
